@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{font:15px/1.45 Arial,Helvetica,sans-serif;margin:0;padding:12px;background:#fff;color:#333}
+.hdr,main,.ftr{max-width:900px;margin:0 auto 16px}
+.hdr{border:2px solid #2e7d32;padding:12px;text-align:center}
+.hdr h1{font-size:clamp(1.05rem,3.5vw,1.5rem);letter-spacing:1px;margin:6px 0 0}
+main{border:2px solid #3f51b5;padding:clamp(10px,3vw,22px)}
+.ftr{border:2px solid #c62828;padding:10px;text-align:center;font-size:.85rem}
+h2{margin:0 0 12px;text-align:center}
+#start{max-width:420px;margin:0 auto;display:grid;gap:10px}
+#start>label{display:grid;gap:4px}
+input[type=text],select,textarea{width:100%;padding:7px 8px;border:1px solid #333;font:14px Arial,sans-serif}
+textarea{min-height:80px;font-family:Consolas,monospace;resize:vertical}
+.lvl{display:flex;gap:14px;flex-wrap:wrap;border:1px solid #999}
+.btn{padding:9px 18px;background:#b3d4fc;border:1px solid #333;font-weight:bold;cursor:pointer;margin-top:10px}
+.btn:hover{background:#9cc6f7}
+.err{color:#c62828;min-height:1.2em;margin:0}
+input:invalid.touched{border-color:#c62828;background:#fdecea}
+.q{border:1px solid #bbb;margin:0 0 14px;padding:12px;background:#fafafa}
+.q legend{font-weight:bold;padding:0 6px}
+.q legend small{color:#666;font-weight:normal}
+.q label{display:block;margin:4px 0}
+pre{background:#272822;color:#f8f8f2;padding:10px;overflow-x:auto;margin:6px 0}
+pre input{width:110px;display:inline-block;padding:2px 5px;font:13px Consolas,monospace}
+.live.ok{border-color:#2e7d32;background:#e8f5e9}.live.no{border-color:#c62828;background:#fdecea}
+.pool,.zone{min-height:34px;padding:4px;border:1px dashed #555;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pool{background:#fff2a8;margin-bottom:8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;margin:4px 0}
+.zone{background:#fff}
+.chip{padding:4px 10px;background:#3f51b5;color:#fff;border-radius:14px;cursor:grab;font-family:Consolas,monospace;font-size:13px}
+.fb{margin-top:8px;font-weight:bold}.fb.ok{color:#2e7d32}.fb.part{color:#e65100}.fb.no{color:#c62828}
+#result{text-align:center;font-size:1.15rem}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.9rem}
+th,td{border:1px solid #777;padding:6px;text-align:left}th{background:#f2f2f2}
+#history{overflow-x:auto}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+[hidden]{display:none!important}

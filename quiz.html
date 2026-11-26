@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лабораторна №4 — Інтерактивний тест з JavaScript</title>
+<link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+<header class="hdr">
+  <p id="who"></p>
+  <h1 id="topic"></h1>
+  <nav><a href="index.html">← На головну</a></nav>
+</header>
+
+<main>
+  <form id="start" novalidate>
+    <h2>Початок тесту</h2>
+    <label>Ім’я та прізвище <input type="text" id="uname" required minlength="3" placeholder="Іван Петренко"></label>
+    <label>Група <input type="text" id="ugroup" required pattern="[А-ЩЬЮЯІЇЄҐA-Z]{2,4}-\d{2}" placeholder="ІО-21"></label>
+    <fieldset class="lvl">
+      <legend>Рівень складності</legend>
+      <label><input type="radio" name="level" value="easy" checked> Початковий</label>
+      <label><input type="radio" name="level" value="medium"> Середній</label>
+      <label><input type="radio" name="level" value="hard"> Складний</label>
+    </fieldset>
+    <p class="err" id="err"></p>
+    <button class="btn" type="submit">Почати тест</button>
+  </form>
+
+  <section id="test" hidden>
+    <div id="quiz"></div>
+    <button class="btn" id="finish">Завершити та перевірити</button>
+  </section>
+
+  <section id="result" hidden></section>
+  <section id="history"></section>
+</main>
+
+<footer class="ftr">Лабораторна робота №4 · JavaScript · DOM · класи ES6+ · localStorage</footer>
+<script src="js/quiz.js"></script>
+</body>
+</html>
